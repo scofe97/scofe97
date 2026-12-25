@@ -4,10 +4,14 @@ Kubernetes 운영, ArgoCD GitOps, CI/CD 표준화, 관측성(Observability), 온
 
 ## Core Focus
 
-- **Kubernetes & GitOps**: Kubernetes · ArgoCD · Helm · Istio · PodSecurity
-- **CI/CD & Registry**: Jenkins · Harbor · Kaniko · Gradle Jib · Bazel
-- **Observability & Infra**: Prometheus · PromQL · Alertmanager · Grafana Alloy · Terraform · Linux
-- **Languages**: Go · Java · Python · Shell
+| 영역 | 기술 스택 |
+|---|---|
+| **Kubernetes & GitOps** | ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat-square&logo=argo&logoColor=white) ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white) ![Istio](https://img.shields.io/badge/Istio-466BB0?style=flat-square&logo=istio&logoColor=white) |
+| **CI/CD & Registry** | ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Harbor](https://img.shields.io/badge/Harbor-60B932?style=flat-square&logo=harbor&logoColor=white) ![Kaniko](https://img.shields.io/badge/Kaniko-FFA600?style=flat-square&logo=kaniko&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white) ![Bazel](https://img.shields.io/badge/Bazel-43A047?style=flat-square&logo=bazel&logoColor=white) |
+| **Observability & Infra** | ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
+| **Languages** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white) |
+
+세부 키워드: PodSecurity · Gradle Jib · PromQL · Alertmanager · Grafana Alloy
 
 ## Featured Repositories
 

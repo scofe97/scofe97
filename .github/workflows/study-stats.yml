@@ -1,0 +1,62 @@
+name: Update Study Stats SVG
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: study-stats
+  cancel-in-progress: false
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v5
+
+      - name: Checkout StudyWrite
+        uses: actions/checkout@v5
+        with:
+          repository: scofe97/StudyWrite
+          path: _repos/StudyWrite
+          fetch-depth: 1
+
+      - name: Checkout StudyLab
+        uses: actions/checkout@v5
+        with:
+          repository: scofe97/StudyLab
+          path: _repos/StudyLab
+          fetch-depth: 1
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Generate study stats SVGs
+        run: |
+          python3 scripts/generate_study_stats.py \
+            --write-repo _repos/StudyWrite \
+            --lab-repo _repos/StudyLab \
+            --out-dir assets \
+            --json-summary
+
+      - name: Commit and push updated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- assets/study-stats-light.svg assets/study-stats-dark.svg
+          if git diff --cached --quiet; then
+            echo "No changes to study stats SVGs."
+            exit 0
+          fi
+          git commit -m "chore: update study stats svg"
+          git push
